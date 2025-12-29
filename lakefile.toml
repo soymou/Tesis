@@ -1,0 +1,10 @@
+name = "Seely"
+version = "0.1.0"
+defaultTargets = ["seely"]
+
+[[lean_lib]]
+name = "Seely"
+
+[[lean_exe]]
+name = "seely"
+root = "Main"
